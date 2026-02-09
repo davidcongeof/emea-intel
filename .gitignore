@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+*.db
+emea_prospects.csv
+.emea-intel/
+*.egg
+.eggs/
